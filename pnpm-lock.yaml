@@ -171,7 +171,7 @@ importers:
     dependencies:
       '@ultirequiem/random-item':
         specifier: ^2.0.1
-        version: 2.0.10
+        version: 2.0.12
     devDependencies:
       '@types/node':
         specifier: ^26.6.5
@@ -537,8 +537,8 @@ packages:
     resolution: {integrity: sha512-e9PamQeZQ8a69fJwJ4jX18GIGFUgnax2uKBVWJlXznN7wJI8crevWDo3hKIDE5Yw9MAwlb7ICG/uV3DAq4EfsQ==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
 
-  '@ultirequiem/random-item@2.0.10':
-    resolution: {integrity: sha512-WrcQ4vxndO9V5Gwk7USoJjUScqV3tpooGghMUUVf8CsTdpTmBoT2yHhyW6ERJVjyPf91c1VkW4ovzrm4jK58FA==}
+  '@ultirequiem/random-item@2.0.12':
+    resolution: {integrity: sha512-tXyhLUqUyffTZ574yabIdyDKY04RoCuw0yyfM7fmsnZZpHDQ251cA6jJjz8fzp/pn9m/eddVYFnzzza5tox6wA==}
     engines: {node: '>=20'}
 
   '@ultirequiem/random-number@3.0.2':
@@ -1611,7 +1611,7 @@ snapshots:
       '@typescript-eslint/types': 8.77.0
       eslint-visitor-keys: 5.0.1
 
-  '@ultirequiem/random-item@2.0.10':
+  '@ultirequiem/random-item@2.0.12':
     dependencies:
       '@ultirequiem/random-number': 3.0.2
       '@ultirequiem/stable-fn': 2.0.3
